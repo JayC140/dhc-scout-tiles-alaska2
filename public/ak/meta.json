@@ -9,7 +9,7 @@
  "maxzoom": 11,
  "tiles": 22651,
  "built": "2026-12-14",
- "v": "2026-12-14-0057",
+ "v": "2026-12-17-0332",
  "planes": 6,
  "veg": "plane 5 channel 2",
  "species": {
@@ -21,7 +21,8 @@
   "moose": "plane 4 channel 1",
   "bighorn": "plane 4 channel 2",
   "goat": "plane 5 channel 0",
-  "turkey": "plane 5 channel 1"
+  "turkey": "plane 5 channel 1",
+  "caribou": "plane 3 channel 1 (Alaska: the pronghorn slot)"
  },
  "sources": {
   "canopy": "LANDFIRE LF2024 Canopy Cover AK, https://edcintl.cr.usgs.gov/arcgis/rest/services/Landfire_LF2024/LF2024_CC_AK/ImageServer/exportImage",
@@ -30,6 +31,15 @@
   "usfs": "USFS EDW_BasicOwnership_01 layer 0",
   "ranges": "ADF&G Alaska Habitat Management Guide distribution maps (1985), hexagon layers of AHMG_Terrestrial_Mammals (sources/ak/models/ahmg-*-hex.geojson), plus ADF&G's black bear home range map; pipeline/ak/model_ranges.py",
   "terrain": "AWS Terrain Tiles z11 (USGS 3DEP and others)",
-  "veg": "LANDFIRE LF2024 Existing Vegetation Type (EVT) Alaska, read on a 0.0009 degree grid"
+  "veg": "LANDFIRE LF2024 Existing Vegetation Type (EVT) Alaska, read on a 0.0009 degree grid",
+  "ranges_goat_caribou": "ADF&G mountain goat home range (LandMammals) and AHMG caribou hexagons, painted into the existing tiles Dec 16 2026 by draw-planner pipeline/ak/add_ranges.py"
+ },
+ "caribou_bits": {
+  "calving": 1,
+  "summer": 2,
+  "insect": 4,
+  "rut": 8,
+  "winter": 16,
+  "migration": 32
  }
 }
